@@ -2,6 +2,10 @@
 
 # Ventoy Fetch
 
+## Repository status — 25 December 2026
+
+Default-branch source reviewed at [`9ff62b31be6c`](https://github.com/damunozx123-debug/ventoy-fetch/commit/9ff62b31be6c72f015c4dbf9f3bd103617c63640). Recorded push CI: [CLI verification and catalog screenshot](https://github.com/damunozx123-debug/ventoy-fetch/actions/runs/41768991188) — success. Package metadata declares version 7.0.1. Source is available on master; no GitHub release assets are listed. The single-command installer and CLI CI are merged, but device compatibility and availability of individual upstream ISO sources require live checks.
+
 ## One-action install (Termux / Linux)
 
 **Recommended:** In Termux, paste this once:
@@ -15,7 +19,7 @@ The installer acquires required system packages, handles the Android storage-per
 Subsequent launches: `~/.local/bin/ventoy-fetch --gui`. Optional aria2, GPG, YAML and Termux:API integrations remain optional; they are not downloaded when unused.
 
 
-> **👋 Meet the maker:** I'm [Daniel Munoz](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PORTFOLIO.md), an Auckland-based Linux/Android problem-solver open to [**junior IT opportunities**](mailto:damunozx123@gmail.com?subject=IT%20work%20opportunity), [**paid troubleshooting**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) and useful collaborations. [**See the project shelf →**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md)
+> **👋 Meet the maker:** I'm [Daniel Munoz](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PORTFOLIO.md), an Auckland-based Linux/Android problem-solver open to [**junior IT opportunities**](mailto:damunozx123@gmail.com?subject=IT%20work%20opportunity), [**paid troubleshooting**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/WORK_WITH_ME.md) and contributor or investment discussions. [**See the project shelf →**](https://github.com/damunozx123-debug/ventoy-fetch/blob/master/PROJECTS.md)
 **🚀 [Download source ZIP](https://github.com/damunozx123-debug/ventoy-fetch/archive/refs/heads/master.zip)** · **[Try the setup guide](#quick-start)** · **[Report a bug](https://github.com/damunozx123-debug/ventoy-fetch/issues)** · ⭐ **[Star this repository](https://github.com/damunozx123-debug/ventoy-fetch)** if it helped you.
 
 *Source ZIP is Python code for Termux, not an installable Android APK; follow the setup instructions below.*
@@ -25,7 +29,7 @@ Subsequent launches: `~/.local/bin/ventoy-fetch --gui`. Optional aria2, GPG, YAM
 
 A Python utility for discovering, selecting, downloading and verifying operating-system and recovery ISOs for [Ventoy](https://www.ventoy.net/) USB drives. Designed for Android + Termux, including situations where a desktop computer is unavailable.
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Platform](https://img.shields.io/badge/Platform-Android%20%2F%20Termux-2d8a68) ![Version](https://img.shields.io/badge/Version-7.0-84d7ff) ![Status](https://img.shields.io/badge/Status-source%20available-75879a)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Platform](https://img.shields.io/badge/Platform-Android%20%2F%20Termux-2d8a68) ![Version](https://img.shields.io/badge/Version-7.0.1-84d7ff) ![Status](https://img.shields.io/badge/Status-source%20available-75879a)
 
 ## At a glance
 
